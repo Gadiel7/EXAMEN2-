@@ -1,0 +1,11 @@
+C:\Users\MI EQUIPO\Downloads\Examen2\servidor\obj\Debug\net8.0\servidor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MI EQUIPO\Downloads\Examen2\servidor\obj\Debug\net8.0\servidor.AssemblyInfoInputs.cache
+C:\Users\MI EQUIPO\Downloads\Examen2\servidor\obj\Debug\net8.0\servidor.AssemblyInfo.cs
+C:\Users\MI EQUIPO\Downloads\Examen2\servidor\obj\Debug\net8.0\servidor.csproj.CoreCompileInputs.cache
+C:\Users\MI EQUIPO\Downloads\Examen2\servidor\bin\Debug\net8.0\servidor.deps.json
+C:\Users\MI EQUIPO\Downloads\Examen2\servidor\bin\Debug\net8.0\servidor.dll
+C:\Users\MI EQUIPO\Downloads\Examen2\servidor\bin\Debug\net8.0\servidor.pdb
+C:\Users\MI EQUIPO\Downloads\Examen2\servidor\obj\Debug\net8.0\servidor.dll
+C:\Users\MI EQUIPO\Downloads\Examen2\servidor\obj\Debug\net8.0\refint\servidor.dll
+C:\Users\MI EQUIPO\Downloads\Examen2\servidor\obj\Debug\net8.0\servidor.pdb
+C:\Users\MI EQUIPO\Downloads\Examen2\servidor\obj\Debug\net8.0\ref\servidor.dll
